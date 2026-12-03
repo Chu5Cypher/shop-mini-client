@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "RTX-3070",
+    "price": 150000,
+    "image": "/images/rtx5090.jpg",
+    "category": "Linh kiện",
+    "stock": 12,
+    "description": "Card đồ họa hiệu năng cao cho gaming 2K và xử lý đồ họa mượt mà."
+  },
+  {
+    "id": 2,
+    "name": "Bàn phím AULA-F75",
+    "price": 420000,
+    "image": "/images/aulaf75.jpg",
+    "category": "Điện tử",
+    "stock": 5,
+    "description": "Bàn phím cơ gasket 75% gọn gàng, gõ êm, hỗ trợ đa chế độ kết nối."
+  },
+  {
+    "id": 3,
+    "name": "Tai nghe Bluetooth",
+    "price": 690000,
+    "image": "/images/headphone-bluetooth.jpg",
+    "category": "Điện tử",
+    "stock": 0,
+    "description": "Tai nghe không dây âm thanh chi tiết, đeo thoải mái cả ngày."
+  },
+  {
+    "id": 4,
+    "name": "Card Wifi6E",
+    "price": 185000,
+    "image": "/images/cardwifi.jpg",
+    "category": "Linh kiện",
+    "stock": 20,
+    "description": "Card mạng Wi-Fi 6E băng thông cao, độ trễ thấp cho PC để bàn."
+  },
+  {
+    "id": 5,
+    "name": "Intel-core i7",
+    "price": 550000,
+    "image": "/images/intel-corei7.jpg",
+    "category": "Linh kiện",
+    "stock": 8,
+    "description": "Bộ vi xử lý đa luồng mạnh mẽ cho làm việc đa nhiệm và giải trí."
+  },
+  {
+    "id": 6,
+    "name": "Chuột không dây",
+    "price": 245000,
+    "image": "/images/chuotkhongday.jpg",
+    "category": "Điện tử",
+    "stock": 15,
+    "description": "Chuột không dây phản hồi nhanh, cảm biến chính xác, gọn nhẹ."
+  },
+  {
+    "id": 7,
+    "name": "RAM DDR4 16GB 3200MHz",
+    "price": 890000,
+    "image": "https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=800&q=80",
+    "category": "Linh kiện",
+    "stock": 18,
+    "description": "Thanh RAM DDR4 dung lượng 16GB bus 3200MHz, tăng tốc đa nhiệm ổn định."
+  },
+  {
+    "id": 8,
+    "name": "SSD NVMe M.2 1TB Gen4",
+    "price": 1650000,
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=800&q=80",
+    "category": "Linh kiện",
+    "stock": 9,
+    "description": "Ổ cứng SSD M.2 NVMe PCIe Gen4 1TB, khởi động OS và tải game siêu nhanh."
+  },
+  {
+    "id": 9,
+    "name": "Mainboard B760M DDR4",
+    "price": 2790000,
+    "image": "https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=800&q=80",
+    "category": "Linh kiện",
+    "stock": 0,
+    "description": "Bo mạch chủ chuẩn mATX bền bỉ, hỗ trợ khe M.2 và kết nối đầy đủ."
+  },
+  {
+    "id": 10,
+    "name": "Nguồn máy tính PSU 650W 80 Plus",
+    "price": 1120000,
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80",
+    "category": "Linh kiện",
+    "stock": 7,
+    "description": "Bộ nguồn 650W chuẩn 80 Plus, cấp điện ổn định và an toàn cho hệ thống."
+  },
+  {
+    "id": 11,
+    "name": "Tản nhiệt khí CPU tháp đôi ARGB",
+    "price": 640000,
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=800&q=80",
+    "category": "Linh kiện",
+    "stock": 14,
+    "description": "Tản nhiệt khí tháp đôi kèm quạt ARGB, giữ nhiệt độ CPU mát mẻ."
+  },
+  {
+    "id": 12,
+    "name": "Vỏ case máy tính kính cường lực",
+    "price": 980000,
+    "image": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=800&q=80",
+    "category": "Linh kiện",
+    "stock": 4,
+    "description": "Thùng máy thoáng khí với mặt hông kính cường lực khoe trọn dàn linh kiện."
+  },
+  {
+    "id": 13,
+    "name": "Lót chuột Gaming cỡ lớn 90x40cm",
+    "price": 165000,
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=800&q=80",
+    "category": "Phụ kiện",
+    "stock": 25,
+    "description": "Bàn di chuột kích thước 90x40cm, bề mặt mịn mượt, viền may chống sờn."
+  },
+  {
+    "id": 14,
+    "name": "Hub chuyển đổi USB-C 7-in-1",
+    "price": 490000,
+    "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?auto=format&fit=crop&w=800&q=80",
+    "category": "Phụ kiện",
+    "stock": 11,
+    "description": "Bộ chia cổng USB-C 7-in-1 mở rộng HDMI, USB-A và đọc thẻ tiện lợi."
+  },
+  {
+    "id": 15,
+    "name": "Giá đỡ laptop nhôm gấp gọn",
+    "price": 230000,
+    "image": "/images/giado.jpg",
+    "category": "Phụ kiện",
+    "stock": 0,
+    "description": "Giá đỡ hợp kim nhôm chắc chắn, nâng góc nhìn chuẩn công thái học."
+  },
+  {
+    "id": 16,
+    "name": "Webcam Full HD 1080p có mic",
+    "price": 580000,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+    "category": "Phụ kiện",
+    "stock": 16,
+    "description": "Webcam 1080p sắc nét tích hợp micro, phù hợp học online và họp trực tuyến."
+  }
+]
